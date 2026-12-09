@@ -579,7 +579,3 @@ Potential next improvements include:
 - Automated frontend and backend test suites.
 
 ---
-
-## License
-
-Add a license file before publishing or distributing this repository. If no license is included, the repository's default copyright remains with its owner and reuse permissions are not automatically granted.
